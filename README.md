@@ -95,9 +95,9 @@ I’m open to **full-time applied AI and .NET roles** in Pakistan or with remote
 
 ## 💼 Experience
 
-### Ashrei Tech — Python for AI Trainee *(Sep–Dec 2026 · Completed)*
+### AshreiTech — Python for AI Trainee *(Sep–Dec 2026 · Completed)*
 
-- Completed the **13-week Python for AI course** at Ashrei Tech.
+- Completed the **13-week Python for AI course** at AshreiTech.
 - Built automation scripts to simplify repetitive tasks.
 - Practiced AI and machine learning concepts through hands-on exercises.
 - Used Python libraries for data processing and AI applications.
@@ -190,12 +190,12 @@ Desktop application simulating a complete accounting workflow from transactions 
 ## 📜 [Certifications](./Certifications/)
 
 - [Aqdaar · Certificate of Recognition](./Certifications/Aqdaar-Certificate-of-Recognition.pdf)
-- [Matriculation · Board of Secondary Education Karachi](./Certifications/Matriculation-Certificate.pdf)
-- [Provisional Certificate · Taqwa Model School](./Certifications/Taqwa-Provisional-Certificate.pdf)
 
 ## 🎓 [Degrees](./Degrees/)
 
-**B.Sc. in Software Engineering** · University of Karachi · 2022–2025 · CGPA 3.2
+- [**B.Sc. in Software Engineering**](./Degrees/BSSE/) · University of Karachi · 2022–2025 · CGPA 3.2 · [Transcript](./Degrees/BSSE/BSSE-Transcript.pdf)
+- [**Intermediate in Pre-Engineering**](./Degrees/Intermediate/) · Adamjee Government Science College · 2019–2021 · [Marksheet](./Degrees/Intermediate/Intermediate-Marksheet.pdf)
+- [**Matriculation in Science**](./Degrees/Matric/) · Taqwa Model School · 2017–2019 · [Certificate](./Degrees/Matric/Matriculation-Certificate.pdf) · [Provisional certificate](./Degrees/Matric/Taqwa-Provisional-Certificate.pdf) · [Marksheet](./Degrees/Matric/Matric-Marksheet.pdf)
 
 ## 💼 [Experience Letters](./Experience-Letters/)
 
