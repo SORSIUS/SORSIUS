@@ -44,3 +44,12 @@ I built a Model Context Protocol server that lets a Groq agent find doctors, che
 ## Education
 
 **B.Sc. in Software Engineering**, University of Karachi · 2022–2025
+
+## Certificates and experience letters
+
+These public copies omit personal identifiers and signatures.
+
+- [Reboot Technologies (Trafix LLC) — Experience letter](./Reboot-Experience-Letter.pdf)
+- [Aqdaar — Certificate of recognition](./Aqdaar-Certificate-of-Recognition.pdf)
+- [Board of Secondary Education Karachi — Matriculation certificate](./Matriculation-Certificate.pdf)
+- [Taqwa Model School — Provisional certificate](./Taqwa-Provisional-Certificate.pdf)
